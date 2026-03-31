@@ -13,11 +13,11 @@ const AboutUs = () => {
             </h3>
             <p className="text-slate-600 mb-4 leading-relaxed">
               DigiVera Healthcare Services LLP is a modern healthcare support organization committed to delivering 
-              <strong> skilled manpower and smart operational solutions</strong> to hospitals, clinics, and healthcare institutions[cite: 7].
+              <strong> skilled manpower and smart operational solutions</strong> to hospitals, clinics, and healthcare institutions.
             </p>
             <p className="text-slate-600 leading-relaxed">
               By combining trained professionals with technology-driven systems, we help healthcare providers streamline operations, 
-              maintain compliance, and focus on delivering high-quality patient care[cite: 8].
+              maintain compliance, and focus on delivering high-quality patient care.
             </p>
           </div>
           <div className="bg-slate-50 p-8 rounded-2xl border-l-4 border-digiTeal shadow-sm">
@@ -25,7 +25,7 @@ const AboutUs = () => {
               <ShieldCheck className="text-digiTeal" /> Our Foundation
             </h4>
             <p className="text-slate-700 italic">
-              "Our foundation is built on reliability, quality, scalability, and trust, making us a dependable partner in the healthcare ecosystem." [cite: 9]
+              "Our foundation is built on reliability, quality, scalability, and trust, making us a dependable partner in the healthcare ecosystem." 
             </p>
           </div>
         </div>
@@ -39,7 +39,7 @@ const AboutUs = () => {
             </h4>
             <p className="opacity-90 leading-relaxed">
               To be a trusted leader in healthcare support services, delivering innovative workforce and technology solutions 
-              that elevate patient care and operational excellence[cite: 59, 60].
+              that elevate patient care and operational excellence.
             </p>
           </div>
 
@@ -50,7 +50,7 @@ const AboutUs = () => {
             </h4>
             <p className="opacity-90 leading-relaxed">
               To empower healthcare providers with reliable manpower and smart solutions, enabling them to focus on 
-              delivering exceptional patient outcomes[cite: 61, 62].
+              delivering exceptional patient outcomes.
             </p>
           </div>
         </div>

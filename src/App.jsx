@@ -75,7 +75,7 @@ function App() {
                   isActive ? activeLink : normalLink
                 }
               >
-                Services
+                SERVICES
               </NavLink>
               <NavLink
                 to="/why-digivera"
@@ -138,7 +138,7 @@ function App() {
                     : "text-slate-800 font-bold"
                 }
               >
-                Services
+                SERVICES
               </NavLink>
               <NavLink
                 to="/why-digivera"
